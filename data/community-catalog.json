@@ -113082,7 +113082,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108186/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113103,6 +113103,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108186/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 705,
+          "sold": 689,
+          "available": 16,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108186/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113159,7 +113171,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108339/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113180,6 +113192,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108339/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 6510,
+          "sold": 6328,
+          "available": 178,
+          "subscribed": 4,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108339/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113236,7 +113260,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108423/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113257,6 +113281,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108423/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 929,
+          "sold": 561,
+          "available": 365,
+          "subscribed": 3,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108423/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113313,7 +113349,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108729/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113343,12 +113379,24 @@
           "available": 37,
           "subscribed": 5,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108729/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "商业、住宅",
+          "total": 1293,
+          "sold": 1257,
+          "available": 34,
+          "subscribed": 2,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 1293,
-        "sold": 1251,
-        "available": 37
+        "sold": 1257,
+        "available": 34
       }
     },
     {
@@ -113390,7 +113438,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108629/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113411,6 +113459,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108629/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "商业、住宅",
+          "total": 154,
+          "sold": 78,
+          "available": 75,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108629/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113467,7 +113527,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108724/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113488,6 +113548,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108724/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 1102,
+          "sold": 860,
+          "available": 236,
+          "subscribed": 6,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108724/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113544,7 +113616,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108709/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113565,6 +113637,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108709/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、门面房",
+          "total": 1614,
+          "sold": 1221,
+          "available": 388,
+          "subscribed": 5,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108709/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113621,7 +113705,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108083/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113651,12 +113735,24 @@
           "available": 481,
           "subscribed": 1,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108083/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 2293,
+          "sold": 1816,
+          "available": 476,
+          "subscribed": 1,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 2293,
-        "sold": 1811,
-        "available": 481
+        "sold": 1816,
+        "available": 476
       }
     },
     {
@@ -113698,7 +113794,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108256/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113719,6 +113815,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108256/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、车位",
+          "total": 2139,
+          "sold": 2138,
+          "available": 1,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108256/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113775,7 +113883,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108404/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113796,6 +113904,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108404/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 2370,
+          "sold": 2277,
+          "available": 29,
+          "subscribed": 64,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108404/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113852,7 +113972,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108787/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113873,6 +113993,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108787/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业、办公",
+          "total": 872,
+          "sold": 842,
+          "available": 29,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108787/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -113929,7 +114061,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108316/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -113959,11 +114091,23 @@
           "available": 13,
           "subscribed": 28,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108316/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 4234,
+          "sold": 4194,
+          "available": 13,
+          "subscribed": 27,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 4234,
-        "sold": 4193,
+        "sold": 4194,
         "available": 13
       }
     },
@@ -114006,7 +114150,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108773/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114027,6 +114171,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108773/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 286,
+          "sold": 286,
+          "available": 0,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108773/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114083,7 +114239,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108522/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114104,6 +114260,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108522/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 56,
+          "sold": 56,
+          "available": 0,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108522/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114160,7 +114328,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108523/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114181,6 +114349,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108523/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 1591,
+          "sold": 1265,
+          "available": 323,
+          "subscribed": 3,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108523/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114237,7 +114417,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/106786/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114258,6 +114438,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/106786/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、别墅",
+          "total": 49,
+          "sold": 45,
+          "available": 3,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/106786/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114314,7 +114506,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/106620/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114344,12 +114536,24 @@
           "available": 5002,
           "subscribed": 903,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/106620/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业、别墅",
+          "total": 21913,
+          "sold": 16023,
+          "available": 4994,
+          "subscribed": 896,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 21913,
-        "sold": 16008,
-        "available": 5002
+        "sold": 16023,
+        "available": 4994
       }
     },
     {
@@ -114391,7 +114595,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/107997/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114412,6 +114616,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/107997/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、车位",
+          "total": 340,
+          "sold": 302,
+          "available": 37,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/107997/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114468,7 +114684,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108096/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114489,6 +114705,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108096/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 4548,
+          "sold": 4489,
+          "available": 53,
+          "subscribed": 6,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108096/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114545,7 +114773,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/107452/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114566,6 +114794,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/107452/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 1234,
+          "sold": 1234,
+          "available": 0,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/107452/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114622,7 +114862,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108702/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114643,6 +114883,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108702/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "办公、商业、住宅",
+          "total": 885,
+          "sold": 552,
+          "available": 333,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108702/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114699,7 +114951,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108262/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114729,12 +114981,24 @@
           "available": 394,
           "subscribed": 12,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108262/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 2523,
+          "sold": 2117,
+          "available": 388,
+          "subscribed": 18,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 2523,
         "sold": 2117,
-        "available": 394
+        "available": 388
       }
     },
     {
@@ -114776,7 +115040,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/107003/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114797,6 +115061,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/107003/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 1694,
+          "sold": 1665,
+          "available": 19,
+          "subscribed": 10,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/107003/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -114853,7 +115129,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108311/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114883,12 +115159,24 @@
           "available": 1069,
           "subscribed": 411,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108311/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 3613,
+          "sold": 2137,
+          "available": 1064,
+          "subscribed": 412,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 3613,
-        "sold": 2133,
-        "available": 1069
+        "sold": 2137,
+        "available": 1064
       }
     },
     {
@@ -114930,7 +115218,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108461/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -114951,6 +115239,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108461/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 1633,
+          "sold": 1606,
+          "available": 26,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108461/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115007,7 +115307,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108357/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115028,6 +115328,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108357/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 508,
+          "sold": 508,
+          "available": 0,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108357/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115084,7 +115396,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108237/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115105,6 +115417,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108237/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 908,
+          "sold": 706,
+          "available": 197,
+          "subscribed": 5,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108237/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115161,7 +115485,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108649/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115191,12 +115515,24 @@
           "available": 27,
           "subscribed": 6,
           "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108649/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、门面房",
+          "total": 2845,
+          "sold": 2812,
+          "available": 24,
+          "subscribed": 9,
+          "todaySold": 0
         }
       ],
       "inventory": {
         "total": 2845,
         "sold": 2812,
-        "available": 27
+        "available": 24
       }
     },
     {
@@ -115238,7 +115574,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/107958/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115259,6 +115595,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/107958/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 807,
+          "sold": 620,
+          "available": 132,
+          "subscribed": 55,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/107958/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115315,7 +115663,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108756/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115336,6 +115684,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108756/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "商业、住宅",
+          "total": 28,
+          "sold": 10,
+          "available": 18,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108756/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115392,7 +115752,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108132/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-03T15:59:01.437737+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115413,6 +115773,18 @@
         },
         {
           "observedAt": "2026-11-03T15:59:01.437737+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108132/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 419,
+          "sold": 286,
+          "available": 133,
+          "subscribed": 0,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108132/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115469,7 +115841,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108488/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-04T15:32:07.054242+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115490,6 +115862,18 @@
         },
         {
           "observedAt": "2026-11-04T15:32:07.054242+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108488/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 667,
+          "sold": 470,
+          "available": 194,
+          "subscribed": 3,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108488/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115546,7 +115930,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108263/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-04T15:32:07.054242+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115567,6 +115951,18 @@
         },
         {
           "observedAt": "2026-11-04T15:32:07.054242+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108263/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅、商业",
+          "total": 1078,
+          "sold": 1024,
+          "available": 1,
+          "subscribed": 53,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108263/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115623,7 +116019,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108465/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-04T15:32:07.054242+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115644,6 +116040,18 @@
         },
         {
           "observedAt": "2026-11-04T15:32:07.054242+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108465/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "商业、住宅",
+          "total": 505,
+          "sold": 494,
+          "available": 9,
+          "subscribed": 2,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108465/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -115700,7 +116108,7 @@
         "name": "南京网上房地产·官方项目销售公示",
         "url": "https://www.njhouse.com.cn/project/info/108438/homePage.html",
         "publishedAt": "",
-        "collectedAt": "2026-11-04T15:32:07.054242+08:00",
+        "collectedAt": "2026-12-13T22:30:02.251720+08:00",
         "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
         "quality": "verified",
         "note": "查询日快照；公示累计成交包含页面所有用途，可能含车位/商业，不是二手住宅成交。"
@@ -115721,6 +116129,18 @@
         },
         {
           "observedAt": "2026-11-04T15:32:07.054242+08:00",
+          "sourceUrl": "https://www.njhouse.com.cn/project/info/108438/homePage.html",
+          "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
+          "scope": "all-project-uses",
+          "uses": "住宅",
+          "total": 461,
+          "sold": 458,
+          "available": 2,
+          "subscribed": 1,
+          "todaySold": 0
+        },
+        {
+          "observedAt": "2026-12-13T22:30:02.251720+08:00",
           "sourceUrl": "https://www.njhouse.com.cn/project/info/108438/homePage.html",
           "basisVersion": "NJHOUSE-ALL-USES-CUMULATIVE-V1",
           "scope": "all-project-uses",
@@ -191317,7 +191737,7 @@
     "hz-xiwang": {
       "status": "stale",
       "error": "HTTPError",
-      "lastAttemptAt": "2026-12-12T00:28:45.156093+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "hz-aoti": {
       "status": "verified",
@@ -191333,7 +191753,7 @@
     },
     "nj-discovery": {
       "status": "verified",
-      "lastSuccessAt": "2026-12-12T23:39:09.774168+08:00",
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00",
       "boundedNewLimit": 16
     },
     "nj-yuemanyunchuanfu": {
@@ -191407,7 +191827,7 @@
     "nj-project-search": {
       "status": "stale",
       "lastSuccessAt": "2026-10-01T15:14:00.886205+08:00",
-      "lastAttemptAt": "2026-12-12T00:28:45.156093+08:00",
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00",
       "matched": 59,
       "rejected": 0,
       "nextPage": 69,
@@ -191417,12 +191837,12 @@
     "nj-stock-directory": {
       "status": "stale",
       "lastSuccessAt": "2026-12-10T23:26:50.390413+08:00",
-      "lastAttemptAt": "2026-12-12T00:28:45.156093+08:00",
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00",
       "matched": 39,
       "rejected": 0,
       "nextPage": 1,
-      "error": "URLError",
-      "matchedThisAttempt": 19
+      "error": "HTTPError",
+      "matchedThisAttempt": 0
     },
     "nj-official-2268150": {
       "status": "verified",
@@ -191723,7 +192143,7 @@
     "nj-official-2977200": {
       "status": "stale",
       "error": "ValueError",
-      "lastAttemptAt": "2026-12-12T23:39:09.774168+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-1790150": {
       "status": "verified",
@@ -192480,7 +192900,7 @@
     "nj-official-108245": {
       "status": "stale",
       "error": "ValueError",
-      "lastAttemptAt": "2026-12-12T23:39:09.774168+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-3189150": {
       "status": "verified",
@@ -194741,7 +195161,7 @@
     "nj-official-108476": {
       "status": "stale",
       "error": "ValueError",
-      "lastAttemptAt": "2026-12-12T23:39:09.774168+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108727": {
       "status": "verified",
@@ -195225,143 +195645,143 @@
     },
     "nj-official-108186": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108339": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108423": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108729": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108629": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108724": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108709": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108083": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108256": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108404": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108787": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108316": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108773": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108522": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108523": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-106786": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-106620": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-107997": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108096": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-107452": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108702": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108262": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-107003": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108311": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108461": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108357": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108237": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108649": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-107958": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108756": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108132": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-03T15:59:01.437737+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108488": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-04T15:32:07.054242+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108263": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-04T15:32:07.054242+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108465": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-04T15:32:07.054242+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108438": {
       "status": "verified",
-      "lastSuccessAt": "2026-11-04T15:32:07.054242+08:00"
+      "lastSuccessAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-108589": {
       "status": "verified",
@@ -195634,7 +196054,7 @@
     "nj-official-108255": {
       "status": "stale",
       "error": "ValueError",
-      "lastAttemptAt": "2026-12-12T23:39:09.774168+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-107726": {
       "status": "verified",
@@ -196683,7 +197103,7 @@
     "nj-official-107471": {
       "status": "stale",
       "error": "ValueError",
-      "lastAttemptAt": "2026-12-12T23:39:09.774168+08:00"
+      "lastAttemptAt": "2026-12-13T22:30:02.251720+08:00"
     },
     "nj-official-106648": {
       "status": "verified",
@@ -196830,6 +197250,6 @@
       "lastSuccessAt": "2026-12-05T17:10:05.229028+08:00"
     }
   },
-  "generatedAt": "2026-12-12T23:39:09.774168+08:00",
+  "generatedAt": "2026-12-13T22:30:02.251720+08:00",
   "complete": false
 }
